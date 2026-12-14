@@ -1,0 +1,5 @@
+# Planos de Horas — protótipo Android
+Importação local de imagens/PDF via ML Kit integrado, Excel XLSX e CSV. Sem permissão de Internet. Rever sempre o texto original e os dados extraídos: a extração automática assume nome seguido de entrada, saída e pares de pausas na mesma linha. Horários com colunas ou outra ordem podem exigir edição. XLS antigo não suportado. Exemplo: `Ana Silva;08:00;16:00;12:00;12:30`.
+O PDF inclui manhã e noite em páginas separadas, duas colunas, cabeçalho na primeira página de cada turno. A contagem representa presença no instante indicado; sinais representam mudança desde a meia hora anterior. O design é aproximado, não foi comparado com o PDF original. Guarda apenas o último horário e definições, não histórico completo.
+## Compilar
+Criar repositório privado GitHub, carregar todos os ficheiros incluindo .github/workflows/build.yml. Em Actions > Compilar APK > Run workflow, descarregar o artefacto PlanosDeHoras-APK. Alternativamente abrir no Android Studio com SDK 35 e JDK 17 e executar gradle assembleDebug (Gradle 8.9). A compilação e execução não foram testadas neste ambiente.
